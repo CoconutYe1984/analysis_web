@@ -1,0 +1,48 @@
+{
+  "name": "bioanalysis-frontend",
+  "version": "1.0.0",
+  "description": "生物测序数据分析系统前端",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.8.1",
+    "antd": "^5.12.5",
+    "@ant-design/icons": "^5.2.6",
+    "@ant-design/plots": "^2.2.3",
+    "axios": "^1.6.2",
+    "react-query": "^3.39.3",
+    "recharts": "^2.8.0",
+    "react-dropzone": "^14.2.3",
+    "dayjs": "^1.11.10",
+    "lodash": "^4.17.21",
+    "classnames": "^2.3.2"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "devDependencies": {
+    "react-scripts": "5.0.1",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "@types/lodash": "^4.14.202",
+    "typescript": "^4.9.5",
+    "web-vitals": "^2.1.4"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "proxy": "http://backend:8000"
+}
